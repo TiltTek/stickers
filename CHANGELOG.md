@@ -6,6 +6,14 @@ All notable changes to `tilttek/stickers` will be documented in this file.
 
 Updates should follow the [Keep a CHANGELOG](https://keepachangelog.com/) principles.
 
+## 0.1.7-alpha - 2026-12-29
+
+### Changed
+
+- Requires `tilttek/sets` 0.4, the minor version released with it, and no earlier one.
+- The documentation says that a code is never given to another sticker.
+- The development requirements name `phil/bench`, which runs the benchmarks.
+
 ## 0.1.6-alpha - 2026-12-11
 
 ### Changed

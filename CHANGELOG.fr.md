@@ -1,4 +1,4 @@
-<!-- phil-dev source-sha256=b14d71a2a60defaa54b33f2a771d8cb60e3b1a8288cb3768b986e77c9f9e8899 -->
+<!-- phil-dev source-sha256=487862c38046492dd74beb873f10d5fe880106899bf73c4471cc7280fcf176da -->
 # Journal des modifications
 
 [English](CHANGELOG.md)
@@ -6,6 +6,14 @@
 Tous les changements notables de `tilttek/stickers` sont consignés dans ce fichier.
 
 Les mises à jour suivent les principes de [Keep a CHANGELOG](https://keepachangelog.com/).
+
+## 0.1.7-alpha - 2026-12-29
+
+### Modifié
+
+- Exige `tilttek/sets` 0.4, la version mineure qui sort avec lui, et aucune plus ancienne.
+- La documentation dit qu'un code n'est jamais donné à un autre autocollant.
+- Les dépendances de développement nomment `phil/bench`, qui exécute les bancs d'essai.
 
 ## 0.1.6-alpha - 2026-12-11
 
